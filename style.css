@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f5f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 250px;
+}
+
+.title {
+  font-size: 20px;
+  color: #5a381e;
+  margin: 5px 0;
+}
+
+.title-ar {
+  font-size: 18px;
+  color: #8b4513;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+button {
+  margin-top: 15px;
+  padding: 8px 12px;
+  background: #d2691e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #a0522d;
+}
